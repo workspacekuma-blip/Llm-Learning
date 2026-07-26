@@ -1,0 +1,26 @@
+# Week 1: Python Fundamentals
+# Variables and basic operations
+
+name = "Kuma"
+age = 25
+height = 5.9
+is_learning = True
+
+print(f"Name: {name}")
+print(f"Age: {age}")
+print(f"Height: {height} feet")
+print(f"Currently learning: {is_learning}")
+
+# Calculation
+birth_year = 2024 - age
+print(f"Birth year: {birth_year}")
+
+# String manipulation
+message = "I am learning Python for LLM applications"
+print(message.upper())
+print(f"Message length: {len(message)}")
+
+# Lists
+skills = ["Python", "Git", "APIs"]
+skills.append("LLMs")
+print(f"Skills: {skills}")
